@@ -1,0 +1,16 @@
+{
+  "name": "erigo-gratis",
+  "description": "Cinco skills para probar la diferencia: textos sin tono de IA, sombras de diseñador, vocabulario de animación, verificación antes de entregar y limpieza de relleno en los textos (stop-slop).",
+  "owner": {
+    "name": "Erigo Estudio",
+    "url": "https://erigoestudio.com"
+  },
+  "plugins": [
+    {
+      "name": "erigo-gratis",
+      "source": "./",
+      "description": "Cinco skills para probar la diferencia: textos sin tono de IA, sombras de diseñador, vocabulario de animación, verificación antes de entregar y limpieza de relleno en los textos (stop-slop).",
+      "version": "2026.12.17"
+    }
+  ]
+}
