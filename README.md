@@ -11,6 +11,10 @@ Cinco skills para probar la diferencia: textos sin tono de IA, sombras de diseñ
 claude plugin marketplace add erigo-estudio/erigo-skills-gratis
 claude plugin install erigo-gratis@erigo-gratis
 ```
+Con el instalador de skills.sh (vale para Claude Code y otros agentes):
+```bash
+npx skills add erigo-estudio/erigo-skills-gratis
+```
 También vale copiar las carpetas de `skills/` a `~/.claude/skills/`.
 
 **Cowork (app de escritorio de Claude):** descarga `erigo-gratis.plugin` de la última versión en *Releases* y arrástralo al chat, o ve a *Personalizar → Plugins → Subir*.
