@@ -39,4 +39,4 @@ No hace falta memorizar nombres: pide la tarea con normalidad y Claude cargará 
 
 Los componentes propios de Erigo están bajo LICENSE.md. Los de terceros conservan su licencia de código abierto (ver THIRD_PARTY_NOTICES.md).
 
-Hecho por [Erigo Estudio](https://erigoestudio.com), Linares. Si te sirve, una estrella en el repositorio nos ayuda a que lo encuentre más gente.
+Hecho por [Erigo Estudio](https://erigoestudio.com), Granada. Si te sirve, una estrella en el repositorio nos ayuda a que lo encuentre más gente.
